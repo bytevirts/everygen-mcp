@@ -83,7 +83,7 @@ This public repository contains connection metadata, documentation and brand ass
 ## Support
 
 - [Website](https://everygen-ai.com)
-- [Support](https://everygen-ai.com/support)
+- [Support](https://everygen-ai.com/contact)
 - [Privacy policy](https://everygen-ai.com/privacy-policy)
 - [Terms of service](https://everygen-ai.com/terms-of-service)
 - Contact: `support@everygen-ai.com`
